@@ -18,10 +18,6 @@ Final-year Computer Science Engineering student who builds practical, user-focus
 Responsive e-commerce web app with product pages, a navigation system, interactive UI components and mobile-friendly layouts.
 **Tech:** HTML, CSS, JavaScript
 
-### 🤖 AI Career Copilot
-Fully client-side, zero-dependency web app for career guidance covering skill analysis and career planning, deployable as a static site on GitHub Pages.
-**Tech:** JavaScript, HTML, CSS
-
 ## 💼 Experience
 
 - **Web Developer Intern – SS Associates** (Jun 2026 – Jul 2026)
